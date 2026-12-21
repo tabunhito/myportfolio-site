@@ -280,20 +280,17 @@ a {
   box-shadow: var(--shadow);
 }
 
-.work-featured {
-  display: grid;
-  grid-template-columns: 1fr 1.15fr;
-}
-
 .work-body {
   padding: 32px;
 }
 
+/* ひのえみくじ：カード上部にトップページのスクリーンショット */
 .work-thumb {
   display: block;
   background: #f3ede0;
-  min-height: 100%;
+  aspect-ratio: 2 / 1;
   overflow: hidden;
+  border-bottom: 1px solid var(--color-border);
 }
 
 .work-thumb img {
@@ -309,36 +306,12 @@ a {
   transform: scale(1.03);
 }
 
-/* スクリーンショット未設定時の和紙風プレースホルダー */
-.thumb-placeholder {
-  height: 100%;
-  min-height: 280px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  background:
-    radial-gradient(circle at 20% 20%, rgba(184, 146, 74, 0.18), transparent 45%),
-    radial-gradient(circle at 80% 85%, rgba(184, 146, 74, 0.14), transparent 40%),
-    #f6f0e3;
-  border-right: 1px solid var(--color-border);
+.work-featured .work-body {
+  padding: 36px 40px 40px;
 }
 
-.thumb-title {
-  font-family: "Noto Serif JP", serif;
-  font-size: 2rem;
-  font-weight: 600;
-  color: #1c1a17;
-  letter-spacing: 0.12em;
-  padding-bottom: 8px;
-  border-bottom: 2px solid #b8924a;
-}
-
-.thumb-sub {
-  font-size: 0.85rem;
-  color: #6b5d45;
-  letter-spacing: 0.1em;
+.work-featured .work-title {
+  font-size: 1.8rem;
 }
 
 .work-meta {
@@ -665,21 +638,6 @@ a {
     gap: 32px;
   }
 
-  .work-featured {
-    grid-template-columns: 1fr;
-  }
-
-  .thumb-placeholder {
-    min-height: 200px;
-    border-right: none;
-    border-bottom: 1px solid var(--color-border);
-  }
-
-  .work-thumb img {
-    height: auto;
-    max-height: 320px;
-  }
-
   .skill-groups {
     grid-template-columns: 1fr;
     gap: 28px;
@@ -734,8 +692,13 @@ a {
     padding: 64px 0;
   }
 
-  .work-body {
+  .work-body,
+  .work-featured .work-body {
     padding: 24px 20px;
+  }
+
+  .work-featured .work-title {
+    font-size: 1.5rem;
   }
 
   .stats {
