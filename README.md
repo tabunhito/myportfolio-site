@@ -16,4 +16,4 @@
 ## 更新するとき
 
 - Works の概要と数字は `index.html` の `#works` セクション、取り組みの詳細はページ下部の `<dialog>`（`#detail-hinoe` / `#detail-hitoblog`）にあります。
-- ひのえみくじのサムネイルは `.work-thumb` の中身です。画像を使う場合は `images/` に置き、プレースホルダーの `<div class="thumb-placeholder">` を `<img>` に置き換えてください。
+- ひのえみくじのサムネイルは `images/hinoe-mikuji.jpg`（トップページのスクリーンショット、1600×1000）です。サイトのデザインを変えたら撮り直してください。
