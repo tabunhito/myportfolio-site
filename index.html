@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>tabunnhito | ポートフォリオ</title>
-  <meta name="description" content="大学生ブロガー tabunnhito のポートフォリオサイト。Webライティング、WordPress、AI活用が得意です。" />
+  <title>吉田 龍生（tabunnhito）| ポートフォリオ</title>
+  <meta name="description" content="四柱推命の占いサービス「ひのえみくじ」をひとりで企画・開発・販売している大学生、吉田 龍生（tabunnhito）のポートフォリオです。" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -19,103 +19,172 @@
       </button>
       <ul class="nav-links">
         <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
         <li><a href="#works">Works</a></li>
+        <li><a href="#skills">Skills</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
+    <!-- Hero -->
     <section id="hero" class="hero">
       <div class="container hero-inner">
-        <p class="hero-eyebrow">Web Writer / Blogger</p>
-        <h1 class="hero-title">tabunnhito</h1>
+        <p class="hero-eyebrow">Webサービスを個人で作って売っている大学生</p>
+        <h1 class="hero-title">吉田 龍生<span class="hero-handle">tabunnhito</span></h1>
         <p class="hero-lead">
-          ブログ「ヒトブログ」を運営する大学生ライターです。<br />
-          言葉とAIを使って、伝わるコンテンツをつくります。
+          四柱推命の占いサービス「ひのえみくじ」を、ひとりで企画・開発・販売しています。<br />
+          AIを使って、誰かの人生に少しでも役立つものを作り続けたい。
         </p>
         <div class="hero-actions">
-          <a href="#works" class="btn btn-primary">実績を見る</a>
+          <a href="#work-hinoe" class="btn btn-primary">ひのえみくじを見る</a>
           <a href="#contact" class="btn btn-ghost">お問い合わせ</a>
         </div>
       </div>
     </section>
 
+    <!-- About -->
     <section id="about" class="section">
       <div class="container">
         <h2 class="section-title">About</h2>
-        <p class="section-text">
-          現在、大学生をしながらブログ「ヒトブログ」を運営しています。
-          日々の学びや気づきを記事として発信するなかで、
-          読者に伝わる文章づくりとWebメディアの運用スキルを磨いてきました。
-          クラウドワークスでの記事執筆も経験し、
-          ライティングを軸に活動の幅を広げています。
-        </p>
-      </div>
-    </section>
-
-    <section id="skills" class="section section-alt">
-      <div class="container">
-        <h2 class="section-title">Skills</h2>
-        <div class="card-grid">
-          <article class="card reveal">
-            <h3 class="card-title">Webライティング</h3>
-            <p class="card-text">
-              読者の目的に寄り添い、わかりやすく伝わる記事を執筆します。
-              構成づくりからSEOを意識した文章まで対応します。
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              通信制の大学を選んだのは、決まった時間に縛られず、気になることや好きなことをしながら学べるからです。その時間を使って2026年からWeb制作を始め、ブログ「ヒトブログ」の運営を経て、2026年7月に占いサービス「ひのえみくじ」を公開しました。
             </p>
-          </article>
-          <article class="card reveal">
-            <h3 class="card-title">WordPress</h3>
-            <p class="card-text">
-              ブログ運営を通して培ったWordPressの構築・運用スキル。
-              記事の公開からカスタマイズまで一通り扱えます。
+            <p>
+              エンジニアとしての実務経験はありません。コードは生成AI（Claude Code）と一緒に書いています。サービスを出してみて一番難しかったのは、作ることより、必要な人に届けることでした。今はSNSやSEOで集客を試しながら、数字を見て改善を続けています。
             </p>
-          </article>
-          <article class="card reveal">
-            <h3 class="card-title">AI活用</h3>
-            <p class="card-text">
-              生成AIを執筆のリサーチや構成づくりに活用。
-              効率と品質の両立を意識した制作フローを実践しています。
-            </p>
-          </article>
+          </div>
+          <dl class="profile">
+            <div class="profile-row">
+              <dt>所属</dt>
+              <dd>新潟産業大学 経済学部 経済経営学科 3年<br /><span class="muted">（ネットの大学 managara・通信制）</span></dd>
+            </div>
+            <div class="profile-row">
+              <dt>卒業予定</dt>
+              <dd>2028年3月</dd>
+            </div>
+            <div class="profile-row">
+              <dt>拠点</dt>
+              <dd>福岡</dd>
+            </div>
+            <div class="profile-row">
+              <dt>志望</dt>
+              <dd>マーケティング・事業企画・DX</dd>
+            </div>
+          </dl>
         </div>
       </div>
     </section>
 
-    <section id="works" class="section">
+    <!-- Works -->
+    <section id="works" class="section section-alt">
       <div class="container">
         <h2 class="section-title">Works</h2>
-        <div class="card-grid">
-          <article class="card reveal">
-            <h3 class="card-title">ブログ「ヒトブログ」運営</h3>
-            <p class="card-text">
-              自身のブログを企画・執筆・運用。
-              オリジナルテーマ作成から記事の継続的な発信までを一人で担当しています。
+
+        <!-- Works① ひのえみくじ -->
+        <article id="work-hinoe" class="work work-featured reveal">
+          <a href="https://hinoe-mikuji.com" class="work-thumb" target="_blank" rel="noopener" aria-label="ひのえみくじを開く">
+            <div class="thumb-placeholder" aria-hidden="true">
+              <span class="thumb-title">ひのえみくじ</span>
+              <span class="thumb-sub">四柱推命の占いサービス</span>
+            </div>
+          </a>
+          <div class="work-body">
+            <p class="work-meta">2026年7月〜運営中（約5か月）</p>
+            <h3 class="work-title">ひのえみくじ</h3>
+            <p class="work-text">
+              2026年7月に公開した四柱推命の占いサービスです。企画から開発、販売、集客までひとりで運営しています。有料商品の販売を始めた9月に、月の売上が1万円を突破しました。
             </p>
-            <a href="https://hitoblog.site" class="card-link" target="_blank" rel="noopener">ブログを見る →</a>
-          </article>
-          <article class="card reveal">
-            <h3 class="card-title">クラウドワークスで記事執筆</h3>
-            <p class="card-text">
-              クラウドワークスを通じて、クライアント向けの記事執筆を担当。
-              ジャンルや要件に合わせたライティングを行ってきました。
+            <ul class="stats">
+              <li><strong>1万円+</strong><span>月の売上（2026年9月）</span></li>
+              <li><strong>100人+</strong><span>Threadsフォロワー</span></li>
+              <li><strong>11種類</strong><span>GA4で計測するイベント</span></li>
+            </ul>
+            <p class="work-role"><span class="label">担当</span>企画・開発・デザイン・販売・SNS運用（すべて個人）</p>
+            <ul class="tags">
+              <li>Next.js</li><li>TypeScript</li><li>Tailwind CSS</li><li>Cloudflare Pages</li><li>Stripe</li><li>GA4</li><li>Search Console</li><li>Claude Code</li><li>画像生成AI</li>
+            </ul>
+            <div class="work-actions">
+              <button type="button" class="btn btn-primary" data-open="detail-hinoe">取り組みを詳しく見る</button>
+              <a href="https://hinoe-mikuji.com" class="card-link" target="_blank" rel="noopener">サイトを見る →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Works② ヒトブログ -->
+        <article id="work-hitoblog" class="work reveal">
+          <div class="work-body">
+            <p class="work-meta">2026年4月〜（2026年8月から更新停止中）</p>
+            <h3 class="work-title">ヒトブログ</h3>
+            <p class="work-text">
+              「今日より、ちょっと詳しい自分へ」をコンセプトにした個人ブログです。サイト制作から記事、集客までひとりで運営しました。2026年8月からは、ひのえみくじに集中するため更新を止めています。
             </p>
-          </article>
+            <ul class="stats">
+              <li><strong>56→72+</strong><span>PageSpeed Insights（モバイル）</span></li>
+              <li><strong>200人+</strong><span>Xフォロワー（開始1か月）</span></li>
+              <li><strong>初収益</strong><span>アフィリエイト（A8.net）</span></li>
+            </ul>
+            <p class="work-role"><span class="label">担当</span>企画・執筆・サイト制作・SNS運用</p>
+            <ul class="tags">
+              <li>WordPress（テーマ自作）</li><li>Rank Math</li><li>Search Console</li><li>A8.net</li><li>Claude Code</li><li>ロリポップ！</li>
+            </ul>
+            <div class="work-actions">
+              <button type="button" class="btn btn-ghost" data-open="detail-hitoblog">やったことを見る</button>
+              <a href="https://hitoblog.site" class="card-link" target="_blank" rel="noopener">ブログを見る →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <div class="skill-groups">
+          <div class="skill-group">
+            <h3>集客・マーケ</h3>
+            <ul class="tags">
+              <li>Threads・Xの運用</li><li>SEO</li><li>GA4</li><li>Search Console</li><li>Fake Doorでの需要検証</li><li>商品の価格設計</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>制作</h3>
+            <ul class="tags">
+              <li>Next.js</li><li>WordPress</li><li>Stripe決済の導入</li>
+            </ul>
+            <p class="skill-note">実装はAIと一緒に行っています</p>
+          </div>
+          <div class="skill-group">
+            <h3>AI活用</h3>
+            <ul class="tags">
+              <li>Claude Code</li><li>画像生成AI</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>ライティング</h3>
+            <ul class="tags">
+              <li>ブログ記事</li><li>商品の本文（人生鑑定書 約6万6千字）</li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
 
+    <!-- Contact -->
     <section id="contact" class="section section-alt">
       <div class="container">
         <h2 class="section-title">Contact</h2>
         <p class="section-text">
-          お仕事のご相談やご連絡は、以下のフォームまたはSNSからお気軽にどうぞ。
+          ご連絡は、以下のフォームまたはSNSからお気軽にどうぞ。
         </p>
         <div class="contact-links">
+          <a href="https://hinoe-mikuji.com" class="contact-link" target="_blank" rel="noopener">ひのえみくじ</a>
+          <a href="https://www.threads.com/@hinoemikuji" class="contact-link" target="_blank" rel="noopener">Threads（@hinoemikuji）</a>
           <a href="https://hitoblog.site" class="contact-link" target="_blank" rel="noopener">ヒトブログ</a>
-          <a href="https://x.com/tabunnhito_blog" class="contact-link" target="_blank" rel="noopener">X (Twitter)</a>
+          <a href="https://x.com/tabunnhito_blog" class="contact-link" target="_blank" rel="noopener">X（@tabunnhito_blog）</a>
         </div>
 
         <form class="contact-form" action="https://formspree.io/f/xbdbryqy" method="POST" novalidate>
@@ -140,9 +209,68 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p>&copy; <span id="year"></span> tabunnhito. All rights reserved.</p>
+      <p>&copy; <span id="year"></span> 吉田 龍生（tabunnhito）</p>
     </div>
   </footer>
+
+  <!-- 詳細モーダル：ひのえみくじ -->
+  <dialog id="detail-hinoe" class="modal" aria-labelledby="detail-hinoe-title">
+    <div class="modal-inner">
+      <button type="button" class="modal-close" data-close aria-label="閉じる">×</button>
+      <p class="work-meta">Works①</p>
+      <h3 id="detail-hinoe-title" class="modal-title">ひのえみくじ</h3>
+
+      <table class="info-table">
+        <tr><th>URL</th><td><a href="https://hinoe-mikuji.com" target="_blank" rel="noopener">hinoe-mikuji.com</a></td></tr>
+        <tr><th>期間</th><td>2026年7月〜運営中（約5か月）</td></tr>
+        <tr><th>担当</th><td>企画・開発・デザイン・販売・SNS運用（すべて個人）</td></tr>
+        <tr><th>無料で使えるもの</th><td>宿命タイプ診断、相性占い、今日のみくじ、ひとことみくじ</td></tr>
+        <tr><th>有料商品</th><td>人生鑑定書（1,480円・買い切り）、大運×2027年運勢（980円）</td></tr>
+        <tr><th>デザイン</th><td>和紙・墨・金の世界観。タイプ別のキャラクター画像10枚は画像生成AIで作成</td></tr>
+        <tr><th>使ったもの</th><td>Next.js / TypeScript / Tailwind CSS / Cloudflare Pages / Stripe / GA4 / Search Console / Claude Code / 画像生成AI</td></tr>
+      </table>
+
+      <h4>作る前に、反応を確かめた</h4>
+      <p>人生鑑定書は、販売ページだけを先に置く「Fake Door」で反応を見てから、本文（約6万6千字）を書き上げました。Stripeの本番審査や特定商取引法の表記も自分で調べて対応し、2026年9月に販売を始めました。</p>
+
+      <h4>ユーザーの声から、2つ目の商品を作った</h4>
+      <p>鑑定書のプレビューで「今の自分が人生のどんな時期にいるのか知りたい」という声をもらいました。そこで、無料の簡易版ページから有料版につなぐ形で「大運×2027年運勢」を企画し、2026年12月に販売を始めました。価格は、学生でも手に取りやすい980円にしています。</p>
+
+      <h4>SNSは、試して数字で判断する</h4>
+      <p>集客の中心はThreadsです。投稿時間を変えながら反応を比べ、タイプ別の「図鑑」形式の投稿がほかの形式より安定して伸びるとわかったので、シリーズとして続けています。リスト型の投稿は、画像を付けると宣伝っぽく見えて反応が落ちたため、テキストだけにしました。</p>
+      <p>占いのジャンルでは、都合のいいことだけを言う投稿や批判的な投稿が伸びやすい傾向があります。ただ、サービスの方針に合わないので、自己分析が好きな人に向けた内容に軸を移しています。</p>
+
+      <h4>うまくいっていないことと、その原因</h4>
+      <p>売上は9月以降、毎月安定していません。9月は積極的に発信していましたが、10月以降はほかのことに時間を使い、一番の集客口だったThreadsの投稿が減ったことが原因だと考えています。今は「毎月安定して1万円」を目標に、発信を立て直しています。</p>
+      <p>また、Search Consoleで検索の表示回数は増えたのに、クリックが伸びていません。その原因を探りながら、SEOの改善を進めています。</p>
+    </div>
+  </dialog>
+
+  <!-- 詳細モーダル：ヒトブログ -->
+  <dialog id="detail-hitoblog" class="modal" aria-labelledby="detail-hitoblog-title">
+    <div class="modal-inner">
+      <button type="button" class="modal-close" data-close aria-label="閉じる">×</button>
+      <p class="work-meta">Works②</p>
+      <h3 id="detail-hitoblog-title" class="modal-title">ヒトブログ</h3>
+
+      <table class="info-table">
+        <tr><th>URL</th><td><a href="https://hitoblog.site" target="_blank" rel="noopener">hitoblog.site</a></td></tr>
+        <tr><th>期間</th><td>2026年4月〜（2026年8月から更新停止中）</td></tr>
+        <tr><th>担当</th><td>企画・執筆・サイト制作・SNS運用</td></tr>
+        <tr><th>使ったもの</th><td>WordPress（テーマ自作）/ Rank Math / Search Console / A8.net / Claude Code / ロリポップ！</td></tr>
+      </table>
+
+      <h4>やったこと</h4>
+      <ul class="detail-list">
+        <li>WordPressのテーマを、Claude Codeを使って一から自作</li>
+        <li>表示速度を改善し、PageSpeed Insights（モバイル）のスコアを56から72以上に</li>
+        <li>Google AdSenseの審査に何度か落ちたため原因を調べ、記事内の企業ロゴ画像が原因だと判断。画像をすべて差し替えた</li>
+        <li>集客の入口として「<a href="https://tools.hitoblog.site/adsense-shindan" target="_blank" rel="noopener">AdSense診断ツール</a>」を作り、立ち上げ初期の検索流入につなげた</li>
+        <li>アフィリエイト（A8.net）で初めての収益が発生</li>
+        <li>X（@tabunnhito_blog）で発信を始め、1か月でフォロワー200人を突破</li>
+      </ul>
+    </div>
+  </dialog>
 
   <script src="script.js"></script>
 </body>
