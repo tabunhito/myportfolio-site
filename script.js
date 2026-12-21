@@ -30,14 +30,35 @@ if ("IntersectionObserver" in window) {
         }
       });
     },
-    { threshold: 0.15 }
+    { threshold: 0.1 }
   );
   revealItems.forEach((item) => observer.observe(item));
 } else {
   revealItems.forEach((item) => item.classList.add("is-visible"));
 }
 
-// お問い合わせフォームのバリデーション
+// Works の詳細モーダル
+document.querySelectorAll("[data-open]").forEach((button) => {
+  const dialog = document.getElementById(button.dataset.open);
+  if (!dialog) return;
+  button.addEventListener("click", () => {
+    dialog.showModal();
+    dialog.scrollTop = 0;
+  });
+});
+
+document.querySelectorAll("dialog.modal").forEach((dialog) => {
+  // ×ボタンで閉じる
+  dialog.querySelectorAll("[data-close]").forEach((btn) => {
+    btn.addEventListener("click", () => dialog.close());
+  });
+  // 背景（モーダルの外側）クリックで閉じる
+  dialog.addEventListener("click", (e) => {
+    if (e.target === dialog) dialog.close();
+  });
+});
+
+// お問い合わせフォーム
 const form = document.querySelector(".contact-form");
 const status = document.querySelector(".form-status");
 
@@ -62,27 +83,16 @@ form.addEventListener("submit", async (e) => {
     return;
   }
 
-  // Formspree のフォームIDが未設定の場合は送信せず案内を表示
-  if (form.action.includes("your-form-id")) {
-    status.classList.add("error");
-    status.textContent =
-      "フォームの送信先が未設定です。Formspree のフォームIDを設定してください。";
-    return;
-  }
-
   try {
     const response = await fetch(form.action, {
       method: "POST",
       body: new FormData(form),
       headers: { Accept: "application/json" },
     });
-    if (response.ok) {
-      status.classList.add("success");
-      status.textContent = "送信しました。ありがとうございます。";
-      form.reset();
-    } else {
-      throw new Error("送信に失敗しました");
-    }
+    if (!response.ok) throw new Error("送信に失敗しました");
+    status.classList.add("success");
+    status.textContent = "送信しました。ありがとうございます。";
+    form.reset();
   } catch (err) {
     status.classList.add("error");
     status.textContent = "送信に失敗しました。時間をおいて再度お試しください。";
